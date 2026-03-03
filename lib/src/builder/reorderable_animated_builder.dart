@@ -906,6 +906,7 @@ class ReorderableAnimatedBuilderState extends State<ReorderableAnimatedBuilder>
         case TargetPlatform.android:
         case TargetPlatform.fuchsia:
         case TargetPlatform.iOS:
+        case TargetPlatform.ohos:
           return ReorderableGridDelayedDragStartListener(
               dragStartDelay: widget.dragStartDelay,
               key: itemGlobalKey,
